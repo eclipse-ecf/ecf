@@ -300,11 +300,6 @@
           <groupId>org.eclipse.tycho</groupId>
           <artifactId>tycho-compiler-plugin</artifactId>
           <version>${tycho-version}</version>
-          <configuration>
-            <compilerArguments>
-              <properties>${project.basedir}/.settings/org.eclipse.jdt.core.prefs</properties>
-            </compilerArguments>
-          </configuration>
         </plugin>
         <plugin>
           <groupId>org.eclipse.tycho</groupId>
