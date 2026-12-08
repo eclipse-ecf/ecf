@@ -6,7 +6,7 @@ Bundle-SymbolicName: org.eclipse.ecf.tests.filetransfer.httpclient5
 Automatic-Module-Name: org.eclipse.ecf.tests.filetransfer.httpclient5
 Bundle-Version: 1.0.0.qualifier
 Fragment-Host: org.eclipse.ecf.tests.filetransfer;bundle-version="2.0.400"
-Bundle-RequiredExecutionEnvironment: JavaSE-11
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Bundle-Localization: fragment
 Require-Bundle: org.eclipse.ecf.provider.filetransfer.httpclient5;bundle-version="1.0.0",
  org.apache.httpcomponents.client5.httpclient5;bundle-version="5.0.2",
