@@ -9,7 +9,7 @@
     <relativePath>../../../</relativePath>
   </parent>
    <artifactId>org.eclipse.ecf.provider.filetransfer.httpclient45.win32</artifactId>
-  <version>1.0.600-SNAPSHOT</version>
+  <version>1.0.700-SNAPSHOT</version>
   <packaging>eclipse-plugin</packaging>
 
 </project>
