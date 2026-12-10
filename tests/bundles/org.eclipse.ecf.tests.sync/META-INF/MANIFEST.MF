@@ -3,10 +3,10 @@ Bundle-ManifestVersion: 2
 Bundle-Name: %plugin.name
 Bundle-SymbolicName: org.eclipse.ecf.tests.sync
 Automatic-Module-Name: org.eclipse.ecf.tests.sync
-Bundle-Version: 1.0.101.qualifier
+Bundle-Version: 1.1.0.qualifier
 Bundle-Activator: org.eclipse.ecf.internal.tests.sync.Activator
 Bundle-Vendor: %plugin.provider
-Bundle-RequiredExecutionEnvironment: J2SE-1.4
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Import-Package: org.eclipse.ecf.core,
  org.eclipse.ecf.core.identity,
  org.eclipse.ecf.sync,

@@ -86,7 +86,7 @@ public class DiscoveryView extends ViewPart implements IShowInSource, ISelection
 		getSite().setSelectionProvider(getSelectionViewer());
 
 		// populate the viewer with the model if available
-		EList resources = DiscoveryEditingDomainProvider.eINSTANCE.getEditingDomain().getResourceSet().getResources();
+		EList<?> resources = DiscoveryEditingDomainProvider.eINSTANCE.getEditingDomain().getResourceSet().getResources();
 		if (resources != null) {
 			getSelectionViewer().setInput(resources.get(0));
 			getSelectionViewer().setSelection(new StructuredSelection(resources.get(0)), true);

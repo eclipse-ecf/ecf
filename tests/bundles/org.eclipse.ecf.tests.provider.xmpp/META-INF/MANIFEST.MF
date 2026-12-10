@@ -18,8 +18,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.ecf.provider.xmpp,
  org.eclipse.ecf.datashare;bundle-version="2.0.0"
 Bundle-Localization: plugin
-Bundle-RequiredExecutionEnvironment: J2SE-1.4,
- CDC-1.1/Foundation-1.1
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Eclipse-LazyStart: true
 Export-Package: org.eclipse.ecf.tests.provider.xmpp,
  org.eclipse.ecf.tests.provider.xmpp.datashare,

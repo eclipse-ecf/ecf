@@ -1529,6 +1529,7 @@ public class RegistrySharedObject extends BaseSharedObject implements IRemoteSer
 						targetContainerID = (ID) oins.readObject();
 					} catch (ClassNotFoundException e1) {
 						String message = "Cannot load class for deserializing call response: " + e1.getLocalizedMessage(); //$NON-NLS-1$
+						oins.close();
 						throw new IOException(message);
 					}
 
@@ -1536,6 +1537,7 @@ public class RegistrySharedObject extends BaseSharedObject implements IRemoteSer
 					final Request request = getRequest(requestId);
 					if (request == null) {
 						log(REQUEST_NOT_FOUND_ERROR_CODE, REQUEST_NOT_FOUND_ERROR_MESSAGE, new NullPointerException());
+						oins.close();
 						return null;
 					}
 

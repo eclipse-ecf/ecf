@@ -1,11 +1,12 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
+Automatic-Module-Name: org.eclipse.ecf.examples.updatesite.server
 Bundle-Name: %plugin.name
 Bundle-SymbolicName: org.eclipse.ecf.examples.updatesite.server;singleton:=true
-Bundle-Version: 1.0.202.qualifier
+Bundle-Version: 1.1.0.qualifier
 Bundle-Activator: org.eclipse.ecf.internal.examples.updatesite.Activator
 Bundle-Vendor: %plugin.provider
-Bundle-RequiredExecutionEnvironment: J2SE-1.4
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Bundle-Localization: plugin
 Import-Package: javax.naming,
  javax.servlet,

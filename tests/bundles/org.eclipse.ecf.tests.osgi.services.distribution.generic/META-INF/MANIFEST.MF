@@ -3,9 +3,9 @@ Bundle-ManifestVersion: 2
 Bundle-Name: %plugin.name
 Bundle-SymbolicName: org.eclipse.ecf.tests.osgi.services.distribution.generic
 Automatic-Module-Name: org.eclipse.ecf.tests.osgi.services.distribution.generic
-Bundle-Version: 1.0.101.qualifier
+Bundle-Version: 1.1.0.qualifier
 Bundle-Vendor: %plugin.provider
-Bundle-RequiredExecutionEnvironment: J2SE-1.5
+Bundle-RequiredExecutionEnvironment: JavaSE-17
 Import-Package: org.osgi.framework,
  org.osgi.util.tracker;version="1.4.2"
 Bundle-Localization: plugin

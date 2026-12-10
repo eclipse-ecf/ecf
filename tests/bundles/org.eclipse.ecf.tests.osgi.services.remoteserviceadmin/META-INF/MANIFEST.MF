@@ -5,7 +5,7 @@ Bundle-SymbolicName: org.eclipse.ecf.tests.osgi.services.remoteserviceadmin
 Automatic-Module-Name: org.eclipse.ecf.tests.osgi.services.remoteserviceadmin
 Bundle-Version: 1.1.200.qualifier
 Bundle-Vendor: %bundle.provider
-Bundle-RequiredExecutionEnvironment: JavaSE-1.6
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Bundle-ActivationPolicy: lazy
 Bundle-Localization: bundle
 Import-Package: org.eclipse.ecf.core,

@@ -5,5 +5,5 @@ Bundle-SymbolicName: org.eclipse.ecf.tests.provider.datashare.nio
 Automatic-Module-Name: org.eclipse.ecf.tests.provider.datashare.nio
 Bundle-Version: 1.0.100.qualifier
 Fragment-Host: org.eclipse.ecf.provider.datashare.nio
-Bundle-RequiredExecutionEnvironment: J2SE-1.4
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Require-Bundle: org.junit

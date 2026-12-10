@@ -97,7 +97,7 @@ public class DiscoveryAgent extends PlatformObject implements ISharedObject {
 		Object object = ctx.getSharedObjectManager().getSharedObject(sharedObjectID);
 		if (object instanceof IPublishedService) {
 			IPublishedService svc = (IPublishedService) object;
-			Map props = svc.getProperties();
+			Map<?, ?> props = svc.getProperties();
 			PublishedServiceDescriptor desc = new PublishedServiceDescriptor(ctx.getLocalContainerID(), sharedObjectID, props);
 			try {
 				ctx.sendMessage(config.getHomeContainerID(), SerializationUtil.serialize(new DiscoveryMessage(DiscoveryMessage.ADDED, desc)));
@@ -121,7 +121,7 @@ public class DiscoveryAgent extends PlatformObject implements ISharedObject {
 		Object object = ctx.getSharedObjectManager().getSharedObject(sharedObjectID);
 		if (object instanceof IPublishedService) {
 			IPublishedService svc = (IPublishedService) object;
-			Map props = svc.getProperties();
+			Map<?, ?> props = svc.getProperties();
 			PublishedServiceDescriptor desc = new PublishedServiceDescriptor(ctx.getLocalContainerID(), sharedObjectID, props);
 			try {
 				ctx.sendMessage(config.getHomeContainerID(), SerializationUtil.serialize(new DiscoveryMessage(DiscoveryMessage.REMOVED, desc)));
@@ -161,7 +161,7 @@ public class DiscoveryAgent extends PlatformObject implements ISharedObject {
 				e.printStackTrace();
 			}
 		} else {
-			ArrayList published = new ArrayList();
+			ArrayList<PublishedServiceDescriptor> published = new ArrayList<>();
 			ISharedObjectContext ctx = config.getContext();
 			ISharedObjectManager mgr = ctx.getSharedObjectManager();
 			ID[] ids = mgr.getSharedObjectIDs();
@@ -170,7 +170,7 @@ public class DiscoveryAgent extends PlatformObject implements ISharedObject {
 				Object object = mgr.getSharedObject(ids[i]);
 				if (object instanceof IPublishedService) {
 					IPublishedService svc = (IPublishedService) object;
-					Map props = svc.getProperties();
+					Map<?, ?> props = svc.getProperties();
 					published.add(new PublishedServiceDescriptor(containerID, ids[i], props));
 				}
 			}

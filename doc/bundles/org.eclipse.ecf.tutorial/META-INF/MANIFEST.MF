@@ -1,8 +1,9 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
+Automatic-Module-Name: org.eclipse.ecf.tutorial
 Bundle-Name: %plugin.name
 Bundle-SymbolicName: org.eclipse.ecf.tutorial;singleton:=true
-Bundle-Version: 1.0.1.qualifier
+Bundle-Version: 1.1.0.qualifier
 Bundle-Activator: org.eclipse.ecf.tutorial.Activator
 Bundle-Vendor: %plugin.provider
 Bundle-Localization: plugin
@@ -14,6 +15,4 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.ecf.datashare,
  org.eclipse.ecf.provider.datashare,
  org.eclipse.ecf.sharedobject
-Eclipse-LazyStart: true
-Bundle-RequiredExecutionEnvironment: J2SE-1.4,
- CDC-1.1/Foundation-1.1
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8

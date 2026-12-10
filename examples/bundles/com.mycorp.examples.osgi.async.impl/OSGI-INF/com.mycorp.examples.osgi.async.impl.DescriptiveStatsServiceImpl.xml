@@ -4,7 +4,7 @@
    <property name="service.intents" value="osgi.async"/>
    <property name="service.exported.configs" value="ecf.generic.server"/>
    <service>
-      <provide interface="com.mycorp.examples.osgi.async.DescriptiveStatsService"/>
+      <provide interface="DescriptiveStatsService"/>
    </service>
    <implementation class="com.mycorp.examples.osgi.async.impl.DescriptiveStatsServiceImpl"/>
 </scr:component>

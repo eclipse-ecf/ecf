@@ -44,16 +44,16 @@ public class ServiceTypeTester extends PropertyTester {
 
 	private boolean isServiceType(Object receiver, Object[] args) {
 		// convert the args to a list we can use for comparison
-		List asList = Arrays.asList(args);
+		List<Object> asList = Arrays.asList(args);
 
 		// extract the sublist from the service types
 		IServiceInfo serviceInfo = (IServiceInfo) receiver;
 		IServiceTypeID serviceTypeId = serviceInfo.getServiceID().getServiceTypeID();
-		List services = serviceTypeId.getEcfServices();
+		List<?> services = serviceTypeId.getEcfServices();
 		if (services.size() < args.length) {
 			return false;
 		}
-		List ecfServices = services.subList(0, args.length);
+		List<?> ecfServices = services.subList(0, args.length);
 		return asList.equals(ecfServices);
 	}
 }

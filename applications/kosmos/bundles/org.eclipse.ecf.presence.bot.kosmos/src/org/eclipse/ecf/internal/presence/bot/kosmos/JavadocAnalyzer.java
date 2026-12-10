@@ -22,7 +22,7 @@ import org.eclipse.osgi.util.NLS;
 
 class JavadocAnalyzer {
 
-	private final Map javadocs = new HashMap();
+	private final Map<String, Object> javadocs = new HashMap<>();
 
 	JavadocAnalyzer() {
 		try {
