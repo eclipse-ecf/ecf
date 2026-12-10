@@ -26,4 +26,3 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Automatic-Module-Name: org.eclipse.ecf.remoteservices.tooling.bndtools
 Bundle-ActivationPolicy: lazy
 Bundle-Localization: plugin
-Service-Component: OSGI-INF/org.eclipse.ecf.remoteservices.tooling.bndtools.PreferencesComponent.xml

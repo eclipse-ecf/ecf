@@ -1,10 +1,11 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
+Automatic-Module-Name: org.eclipse.ecf.tutorial.distribution.common
 Bundle-Name: ECF EclipseCon 2009 Tutorial Common
 Bundle-SymbolicName: org.eclipse.ecf.tutorial.distribution.common
-Bundle-Version: 1.0.0
+Bundle-Version: 1.1.0
 Bundle-Vendor: Eclipse.org
-Bundle-RequiredExecutionEnvironment: J2SE-1.5
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Import-Package: org.eclipse.osgi.service.environment,
  org.osgi.framework,
  org.osgi.util.tracker

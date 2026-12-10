@@ -67,12 +67,12 @@
     </location>
     <location followRepositoryReferences="false" includeAllPlatforms="true" includeConfigurePhase="false" includeMode="slicer" includeSource="true" type="InstallableUnit">
       <unit id="bndtools.main.feature.feature.group" version="0.0.0"/>
-      <repository location="https://bndtools.org/bndtools.p2.repo/7.1.0"/>
+      <repository location="https://bndtools.org/bndtools.p2.repo/7.5.0"/>
     </location>
     <location followRepositoryReferences="false" includeAllPlatforms="true" includeConfigurePhase="false" includeMode="slicer" includeSource="true" type="InstallableUnit">
       <unit id="org.eclipse.jetty.security" version="0.0.0"/>
       <unit id="org.eclipse.jgit" version="0.0.0"/>
-      <repository location="https://download.eclipse.org/egit/updates-stable-nightly"/>
+      <repository location="https://download.eclipse.org/egit/updates"/>
     </location>
     <location followRepositoryReferences="false" includeAllPlatforms="true" includeConfigurePhase="false" includeMode="slicer" includeSource="true" type="InstallableUnit">
       <unit id="org.eclipse.equinox.core.feature.feature.group" version="0.0.0"/>

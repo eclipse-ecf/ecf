@@ -141,9 +141,9 @@ public class ChatRoomMessageHandler implements IChatRoomMessageHandler {
 	private static final Pattern BINDING_PATTERN = Pattern
 			.compile(BINDING_REGEX);
 
-	private Map messageSenders;
-	private Map newsgroups;
-	private Set operators;
+	private Map<ID, IChatRoomMessageSender> messageSenders;
+	private Map<Object, Object> newsgroups;
+	private Set<String> operators;
 	private Properties messages;
 	private Properties commands;
 	private JavadocAnalyzer analyzer;
@@ -202,13 +202,13 @@ public class ChatRoomMessageHandler implements IChatRoomMessageHandler {
 	}
 
 	public ChatRoomMessageHandler() {
-		messageSenders = new HashMap();
+		messageSenders = new HashMap<>();
 		analyzer = new JavadocAnalyzer();
 
 		try {
 			parseOperators();
 		} catch (Exception e) {
-			operators = Collections.EMPTY_SET;
+			operators = Collections.emptySet();
 		}
 
 		try {
@@ -232,7 +232,7 @@ public class ChatRoomMessageHandler implements IChatRoomMessageHandler {
 		try {
 			parseNewsgroup();
 		} catch (Exception e) {
-			newsgroups = Collections.EMPTY_MAP;
+			newsgroups = (Map<Object,Object>) Collections.emptyMap();
 		}
 	}
 
@@ -244,7 +244,7 @@ public class ChatRoomMessageHandler implements IChatRoomMessageHandler {
 		stream.close();
 		String operatorString = properties.getProperty("operators");
 		String[] operators = operatorString.split(",");
-		this.operators = new HashSet(operators.length);
+		this.operators = new HashSet<>(operators.length);
 		for (int i = 0; i < operators.length; i++) {
 			this.operators.add(operators[i].trim());
 		}
@@ -268,7 +268,7 @@ public class ChatRoomMessageHandler implements IChatRoomMessageHandler {
 		Properties commandsAll = new Properties();
 		commandsAll.load(ChatRoomMessageHandler.class
 				.getResourceAsStream("custom.properties")); //$NON-NLS-1$
-		Enumeration keys = commandsAll.keys();
+		Enumeration<?> keys = commandsAll.keys();
 		while (keys.hasMoreElements()) {
 			String key = (String) keys.nextElement();
 			String keyRegex = key + "_Regex"; //$NON-NLS-1$
@@ -283,8 +283,8 @@ public class ChatRoomMessageHandler implements IChatRoomMessageHandler {
 		Properties properties = new Properties();
 		properties.load(JavadocAnalyzer.class
 				.getResourceAsStream("newsgroup.txt"));
-		newsgroups = new HashMap();
-		for (Iterator it = properties.keySet().iterator(); it.hasNext();) {
+		newsgroups = new HashMap<>();
+		for (Iterator<?> it = properties.keySet().iterator(); it.hasNext();) {
 			Object key = it.next();
 			Object value = properties.get(key);
 			newsgroups.put(key, value);
@@ -582,7 +582,7 @@ public class ChatRoomMessageHandler implements IChatRoomMessageHandler {
 		FileWriter out = new FileWriter(file);
 		out
 				.write("<html>\n<head><title>" + title + "</title></head>\n<body>\n<table cellspacing=\"2\" cellpadding=\"2\" border=\"0\">\n"); //$NON-NLS-1$
-		Set set = properties.keySet();
+		Set<?> set = properties.keySet();
 		String[] propertiesSorted = (String[]) set.toArray(new String[set
 				.size()]);
 		Arrays.sort(propertiesSorted);
@@ -750,7 +750,7 @@ public class ChatRoomMessageHandler implements IChatRoomMessageHandler {
 
 		/* handle custom commands - see custom.properties */
 		Matcher cmdMatcher = null;
-		Enumeration keys = commands.keys();
+		Enumeration<?> keys = commands.keys();
 		while (keys.hasMoreElements()) {
 			String key = (String) keys.nextElement();
 			Pattern pattern = Pattern.compile(key);

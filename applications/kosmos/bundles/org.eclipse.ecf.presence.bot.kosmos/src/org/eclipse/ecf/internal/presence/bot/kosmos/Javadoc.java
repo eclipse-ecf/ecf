@@ -19,11 +19,11 @@ class Javadoc {
 	private static final String LINK_PREFIX = "http://help.eclipse.org/stable/nftopic/org.eclipse.platform.doc.isv/reference/api/"; //$NON-NLS-1$
 	private static final String LINK_SUFFIX = ".html"; //$NON-NLS-1$
 
-	private Map javadocs;
+	private Map<?, ?> javadocs;
 	private String fqn;
 	private String link;
 
-	Javadoc(Map javadocs, String fullQualifiedName) {
+	Javadoc(Map<?, ?> javadocs, String fullQualifiedName) {
 		this.javadocs = javadocs;
 		fqn = fullQualifiedName;
 		link = LINK_PREFIX + fqn.replaceAll("\\.", "/") + LINK_SUFFIX; //$NON-NLS-1$ //$NON-NLS-2$

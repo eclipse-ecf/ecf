@@ -1,11 +1,12 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
+Automatic-Module-Name: org.eclipse.ecf.sync.resources.core
 Bundle-Name: %plugin.name
 Bundle-SymbolicName: org.eclipse.ecf.sync.resources.core;singleton:=true
-Bundle-Version: 1.0.1.qualifier
+Bundle-Version: 1.1.0.qualifier
 Bundle-Activator: org.eclipse.ecf.internal.sync.resources.core.SyncResourcesCore
 Bundle-Vendor: %plugin.provider
-Bundle-RequiredExecutionEnvironment: J2SE-1.4
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Import-Package: org.eclipse.core.runtime,
  org.eclipse.ecf.core.identity,
  org.eclipse.ecf.core.util,

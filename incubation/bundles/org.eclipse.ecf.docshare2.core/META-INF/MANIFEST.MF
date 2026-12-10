@@ -1,5 +1,6 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
+Automatic-Module-Name: org.eclipse.ecf.docshare2.core
 Bundle-Name: %plugin.name
 Bundle-SymbolicName: org.eclipse.ecf.docshare2.core
 Bundle-Version: 2.1.1.qualifier
@@ -14,7 +15,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.core.filesystem;bundle-version="1.2.0",
  org.eclipse.core.filebuffers;bundle-version="3.5.0",
  org.eclipse.core.resources;bundle-version="3.5.0"
-Bundle-RequiredExecutionEnvironment: J2SE-1.4
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Eclipse-LazyStart: true
 Export-Package: org.eclipse.ecf.docshare2,
  org.eclipse.ecf.docshare2.messages,

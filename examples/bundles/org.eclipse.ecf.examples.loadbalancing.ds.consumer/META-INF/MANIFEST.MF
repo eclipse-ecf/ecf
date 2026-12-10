@@ -4,8 +4,8 @@ Bundle-Name: %bundleName
 Bundle-Vendor: %bundleProvider
 Bundle-SymbolicName: org.eclipse.ecf.examples.loadbalancing.ds.consumer;singleton:=true
 Automatic-Module-Name: org.eclipse.ecf.examples.loadbalancing.consumer
-Bundle-Version: 1.0.101.qualifier
-Bundle-RequiredExecutionEnvironment: J2SE-1.5
+Bundle-Version: 1.1.0.qualifier
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Require-Bundle: org.eclipse.equinox.common
 Import-Package: org.eclipse.ecf.examples.loadbalancing,
  org.eclipse.ecf.remoteservice,

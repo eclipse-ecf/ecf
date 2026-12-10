@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: %pluginName
 Bundle-SymbolicName: org.eclipse.ecf.presence.bot.kosmos;singleton:=true
 Automatic-Module-Name: org.eclipse.ecf.presence.bot.kosmos
-Bundle-Version: 1.0.400.qualifier
+Bundle-Version: 1.1.0.qualifier
 Bundle-Vendor: %pluginProvider
 Bundle-Provider: %providerName
 Bundle-Localization: plugin
@@ -15,6 +15,6 @@ Import-Package: org.eclipse.core.runtime,
  org.eclipse.osgi.service.datalocation;version="1.0.0",
  org.eclipse.osgi.util;version="1.0.0",
  org.osgi.framework;version="1.4.0"
-Bundle-RequiredExecutionEnvironment: J2SE-1.4
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
 Bundle-Activator: org.eclipse.ecf.internal.presence.bot.kosmos.Activator
 Bundle-ActivationPolicy: lazy

@@ -13,6 +13,7 @@ compilers.p.build.src.includes=1
 compilers.p.deprecated=1
 compilers.p.discouraged-class=0
 compilers.p.exec-env-too-low=2
+compilers.p.ignored-resource-protocols=
 compilers.p.internal=1
 compilers.p.missing-packages=2
 compilers.p.missing-version-export-package=2

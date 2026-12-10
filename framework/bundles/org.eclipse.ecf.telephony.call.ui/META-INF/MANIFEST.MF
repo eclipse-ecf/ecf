@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: %plugin.name
 Bundle-SymbolicName: org.eclipse.ecf.telephony.call.ui
 Automatic-Module-Name: org.eclipse.ecf.telephony.call.ui
-Bundle-Version: 1.3.200.qualifier
+Bundle-Version: 1.4.0.qualifier
 Bundle-Activator: org.eclipse.ecf.internal.telephony.call.ui.Activator
 Bundle-Vendor: %plugin.provider
 Eclipse-LazyStart: true
@@ -16,5 +16,4 @@ Require-Bundle: org.eclipse.ui,
 Export-Package: org.eclipse.ecf.internal.telephony.call.ui;version="1.3.0";x-internal:=true,
  org.eclipse.ecf.telephony.call.ui.actions;version="1.3.0"
 Bundle-ActivationPolicy: lazy
-Bundle-RequiredExecutionEnvironment: CDC-1.0/Foundation-1.0,
- J2SE-1.3
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8

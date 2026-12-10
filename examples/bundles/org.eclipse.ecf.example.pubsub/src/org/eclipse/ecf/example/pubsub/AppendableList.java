@@ -24,9 +24,9 @@ public class AppendableList implements Serializable {
 
 	private static final long serialVersionUID = -5447897626712251185L;
 
-	private transient ListenerList listeners;
+	private transient ListenerList<IAppendableListListener> listeners;
 	
-	protected final List values = new ArrayList();
+	protected final List<Object> values = new ArrayList<>();
 	
 	public void addListener(IAppendableListListener listener) {
 		getListenerList().add(listener);
@@ -54,9 +54,9 @@ public class AppendableList implements Serializable {
 		}
 	}
 	
-	protected synchronized ListenerList getListenerList() {
+	protected synchronized ListenerList<IAppendableListListener> getListenerList() {
 		if (listeners == null)
-			listeners = new ListenerList();
+			listeners = new ListenerList<>();
 		
 		return listeners;
 	}

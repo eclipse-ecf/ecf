@@ -300,7 +300,7 @@ public class SyncResourcesCore extends Plugin implements
 		super.start(ctxt);
 		attachListener();
 		preferences = new InstanceScope().getNode(SyncResourcesCore.PLUGIN_ID);
-		defaultPreferences = new DefaultScope()
+		defaultPreferences = DefaultScope.INSTANCE
 				.getNode(SyncResourcesCore.PLUGIN_ID);
 	}
 
